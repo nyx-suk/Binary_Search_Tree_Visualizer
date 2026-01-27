@@ -21,16 +21,27 @@ A web-based Binary Search Tree (BST) visualizer built using React and Vite. This
 ## Project Structure
 
 Binary_Search_Tree_Visualizer/
+
 ├── public/
+
 ├── src/
+
 │   ├── components/
+
 │   ├── utils/
+
 │   ├── App.jsx
+
 │   └── main.jsx
+
 ├── index.html
+
 ├── package.json
+
 ├── vite.config.js
+
 └── README.md
+
 
 ## Getting Started
 
